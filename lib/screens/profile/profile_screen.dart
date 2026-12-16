@@ -248,13 +248,6 @@ class ProfileScreen extends ConsumerWidget {
       kind: AppButtonKind.outlined,
       onPressed: () async {
         await ref.read(authControllerProvider.notifier).signOut();
-        if (context.mounted) {
-          Navigator.pushNamedAndRemoveUntil(
-            context,
-            AppRoutes.welcome,
-            (route) => false,
-          );
-        }
       },
     ),
   ];
